@@ -57,8 +57,6 @@ into `images/degraded/`, applies all four methods, writes enhanced images to
 | photo2.jpg | Own photograph | Own work |
 | photo3.jpg | Own photograph | Own work |
 
-(If using downloaded images, replace this row with the URL and the exact
-license, e.g. Unsplash license / CC BY 4.0, and give author credit.)
 
 ## Notes
 The clean originals serve only as references for the synthetic degradations;
