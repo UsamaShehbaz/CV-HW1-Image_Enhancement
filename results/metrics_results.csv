@@ -1,0 +1,7 @@
+Image,Method,PSNR_dB,SSIM
+shadows,Histogram Equalization,17.88,0.804
+shadows,CLAHE,23.73,0.8908
+low_contrast,Histogram Equalization,20.68,0.8059
+low_contrast,CLAHE,19.6,0.8026
+reference,Histogram Equalization,21.88,0.9128
+reference,CLAHE,22.29,0.9228
